@@ -1,0 +1,3 @@
+# Displaying with a specific aspect ratio, responsively
+
+You can set the default width and height, in pixels, in the display settings for a field (e.g. 850px x 1100px for an 8.5 x 11" paper) and then use [FitVids](https://github.com/backdrop-contrib/fitvids) to make it responsive to the width of the container it is in, keeping the aspect ratio. (You'll need to add your site's URL to the "Custom Iframe URLs" FitVids settings. If you want to make sure this is only applied to PDFJS iframes from your site, you can extend the URL you add using this format: `https://example.org/modules/pdfjs`).
